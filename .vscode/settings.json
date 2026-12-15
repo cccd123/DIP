@@ -1,0 +1,11 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.testing.unittestEnabled": true,
+  "python.testing.pytestEnabled": false,
+  "python.testing.unittestArgs": ["-v", "-s", "tests", "-p", "test_*.py"],
+  "files.encoding": "utf8",
+  "files.exclude": {"**/__pycache__": true},
+  "search.exclude": {".venv": true, "local_only": true, "output": true},
+  "terminal.integrated.env.windows": {"PYTHONUTF8": "1"}
+}

@@ -117,3 +117,4 @@ git push
 - **看不到图片窗口**：这是正常行为，双击 `output/` 中的 PNG 查看。
 - **结果测试失败且提示文件不足**：先完整运行 `run_all.py`，不要中途关闭终端。
 - **运行按钮用了其他 Python**：重新执行“Python: Select Interpreter”，必要时重开终端。
+- **`git push` 出现 TLS 握手超时**：本机代理的 TUN 模式可能接管代理自身出站连接；先在现有代理客户端修正路由或临时关闭 TUN，再执行 `git push`。首次上传使用绑定本机网卡的 GitHub HTTPS API，未修改系统代理或 Git 全局设置。
